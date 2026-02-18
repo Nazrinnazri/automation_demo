@@ -1,0 +1,17 @@
+package basicpckg;
+interface TVRemote{
+	
+	
+}
+
+	
+public class Tv {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
+
+
